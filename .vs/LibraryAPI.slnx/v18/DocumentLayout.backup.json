@@ -1,0 +1,327 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Programs\\Labs\\LibraryAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8AE79801-3817-F19D-9539-72EAE078E0E4}|LibraryAPI\\LibraryAPI.csproj|d:\\programs\\labs\\libraryapi\\libraryapi\\controllers\\authorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AE79801-3817-F19D-9539-72EAE078E0E4}|LibraryAPI\\LibraryAPI.csproj|solutionrelative:libraryapi\\controllers\\authorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AE79801-3817-F19D-9539-72EAE078E0E4}|LibraryAPI\\LibraryAPI.csproj|d:\\programs\\labs\\libraryapi\\libraryapi\\data\\librarydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AE79801-3817-F19D-9539-72EAE078E0E4}|LibraryAPI\\LibraryAPI.csproj|solutionrelative:libraryapi\\data\\librarydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AE79801-3817-F19D-9539-72EAE078E0E4}|LibraryAPI\\LibraryAPI.csproj|d:\\programs\\labs\\libraryapi\\libraryapi\\services\\iauthorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AE79801-3817-F19D-9539-72EAE078E0E4}|LibraryAPI\\LibraryAPI.csproj|solutionrelative:libraryapi\\services\\iauthorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AE79801-3817-F19D-9539-72EAE078E0E4}|LibraryAPI\\LibraryAPI.csproj|d:\\programs\\labs\\libraryapi\\libraryapi\\services\\authorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AE79801-3817-F19D-9539-72EAE078E0E4}|LibraryAPI\\LibraryAPI.csproj|solutionrelative:libraryapi\\services\\authorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AE79801-3817-F19D-9539-72EAE078E0E4}|LibraryAPI\\LibraryAPI.csproj|d:\\programs\\labs\\libraryapi\\libraryapi\\repositories\\iauthorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AE79801-3817-F19D-9539-72EAE078E0E4}|LibraryAPI\\LibraryAPI.csproj|solutionrelative:libraryapi\\repositories\\iauthorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AE79801-3817-F19D-9539-72EAE078E0E4}|LibraryAPI\\LibraryAPI.csproj|d:\\programs\\labs\\libraryapi\\libraryapi\\repositories\\bookrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AE79801-3817-F19D-9539-72EAE078E0E4}|LibraryAPI\\LibraryAPI.csproj|solutionrelative:libraryapi\\repositories\\bookrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AE79801-3817-F19D-9539-72EAE078E0E4}|LibraryAPI\\LibraryAPI.csproj|d:\\programs\\labs\\libraryapi\\libraryapi\\repositories\\authorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AE79801-3817-F19D-9539-72EAE078E0E4}|LibraryAPI\\LibraryAPI.csproj|solutionrelative:libraryapi\\repositories\\authorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AE79801-3817-F19D-9539-72EAE078E0E4}|LibraryAPI\\LibraryAPI.csproj|d:\\programs\\labs\\libraryapi\\libraryapi\\entities\\author.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AE79801-3817-F19D-9539-72EAE078E0E4}|LibraryAPI\\LibraryAPI.csproj|solutionrelative:libraryapi\\entities\\author.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AE79801-3817-F19D-9539-72EAE078E0E4}|LibraryAPI\\LibraryAPI.csproj|d:\\programs\\labs\\libraryapi\\libraryapi\\dto\\bookdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AE79801-3817-F19D-9539-72EAE078E0E4}|LibraryAPI\\LibraryAPI.csproj|solutionrelative:libraryapi\\dto\\bookdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AE79801-3817-F19D-9539-72EAE078E0E4}|LibraryAPI\\LibraryAPI.csproj|d:\\programs\\labs\\libraryapi\\libraryapi\\dto\\authordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AE79801-3817-F19D-9539-72EAE078E0E4}|LibraryAPI\\LibraryAPI.csproj|solutionrelative:libraryapi\\dto\\authordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AE79801-3817-F19D-9539-72EAE078E0E4}|LibraryAPI\\LibraryAPI.csproj|d:\\programs\\labs\\libraryapi\\libraryapi\\dateonlyjsonconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AE79801-3817-F19D-9539-72EAE078E0E4}|LibraryAPI\\LibraryAPI.csproj|solutionrelative:libraryapi\\dateonlyjsonconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AE79801-3817-F19D-9539-72EAE078E0E4}|LibraryAPI\\LibraryAPI.csproj|d:\\programs\\labs\\libraryapi\\libraryapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AE79801-3817-F19D-9539-72EAE078E0E4}|LibraryAPI\\LibraryAPI.csproj|solutionrelative:libraryapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AE79801-3817-F19D-9539-72EAE078E0E4}|LibraryAPI\\LibraryAPI.csproj|d:\\programs\\labs\\libraryapi\\libraryapi\\repositories\\ibookrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AE79801-3817-F19D-9539-72EAE078E0E4}|LibraryAPI\\LibraryAPI.csproj|solutionrelative:libraryapi\\repositories\\ibookrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AE79801-3817-F19D-9539-72EAE078E0E4}|LibraryAPI\\LibraryAPI.csproj|d:\\programs\\labs\\libraryapi\\libraryapi\\entities\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AE79801-3817-F19D-9539-72EAE078E0E4}|LibraryAPI\\LibraryAPI.csproj|solutionrelative:libraryapi\\entities\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AE79801-3817-F19D-9539-72EAE078E0E4}|LibraryAPI\\LibraryAPI.csproj|d:\\programs\\labs\\libraryapi\\libraryapi\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AE79801-3817-F19D-9539-72EAE078E0E4}|LibraryAPI\\LibraryAPI.csproj|solutionrelative:libraryapi\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AE79801-3817-F19D-9539-72EAE078E0E4}|LibraryAPI\\LibraryAPI.csproj|d:\\programs\\labs\\libraryapi\\libraryapi\\services\\ibookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AE79801-3817-F19D-9539-72EAE078E0E4}|LibraryAPI\\LibraryAPI.csproj|solutionrelative:libraryapi\\services\\ibookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AE79801-3817-F19D-9539-72EAE078E0E4}|LibraryAPI\\LibraryAPI.csproj|d:\\programs\\labs\\libraryapi\\libraryapi\\services\\bookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AE79801-3817-F19D-9539-72EAE078E0E4}|LibraryAPI\\LibraryAPI.csproj|solutionrelative:libraryapi\\services\\bookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 331,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 69,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BookRepository.cs",
+              "DocumentMoniker": "D:\\Programs\\Labs\\LibraryAPI\\LibraryAPI\\Repositories\\BookRepository.cs",
+              "RelativeDocumentMoniker": "LibraryAPI\\Repositories\\BookRepository.cs",
+              "ToolTip": "D:\\Programs\\Labs\\LibraryAPI\\LibraryAPI\\Repositories\\BookRepository.cs",
+              "RelativeToolTip": "LibraryAPI\\Repositories\\BookRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAowAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T13:41:44.046Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IAuthorRepository.cs",
+              "DocumentMoniker": "D:\\Programs\\Labs\\LibraryAPI\\LibraryAPI\\Repositories\\IAuthorRepository.cs",
+              "RelativeDocumentMoniker": "LibraryAPI\\Repositories\\IAuthorRepository.cs",
+              "ToolTip": "D:\\Programs\\Labs\\LibraryAPI\\LibraryAPI\\Repositories\\IAuthorRepository.cs",
+              "RelativeToolTip": "LibraryAPI\\Repositories\\IAuthorRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T13:11:47.792Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LibraryDbContext.cs",
+              "DocumentMoniker": "D:\\Programs\\Labs\\LibraryAPI\\LibraryAPI\\Data\\LibraryDbContext.cs",
+              "RelativeDocumentMoniker": "LibraryAPI\\Data\\LibraryDbContext.cs",
+              "ToolTip": "D:\\Programs\\Labs\\LibraryAPI\\LibraryAPI\\Data\\LibraryDbContext.cs",
+              "RelativeToolTip": "LibraryAPI\\Data\\LibraryDbContext.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAmwBsAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T13:15:42.794Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AuthorsController.cs",
+              "DocumentMoniker": "D:\\Programs\\Labs\\LibraryAPI\\LibraryAPI\\Controllers\\AuthorsController.cs",
+              "RelativeDocumentMoniker": "LibraryAPI\\Controllers\\AuthorsController.cs",
+              "ToolTip": "D:\\Programs\\Labs\\LibraryAPI\\LibraryAPI\\Controllers\\AuthorsController.cs",
+              "RelativeToolTip": "LibraryAPI\\Controllers\\AuthorsController.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAwwDUAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T13:10:55.264Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AuthorService.cs",
+              "DocumentMoniker": "D:\\Programs\\Labs\\LibraryAPI\\LibraryAPI\\Services\\AuthorService.cs",
+              "RelativeDocumentMoniker": "LibraryAPI\\Services\\AuthorService.cs",
+              "ToolTip": "D:\\Programs\\Labs\\LibraryAPI\\LibraryAPI\\Services\\AuthorService.cs",
+              "RelativeToolTip": "LibraryAPI\\Services\\AuthorService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAgwCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T13:11:18.569Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IAuthorService.cs",
+              "DocumentMoniker": "D:\\Programs\\Labs\\LibraryAPI\\LibraryAPI\\Services\\IAuthorService.cs",
+              "RelativeDocumentMoniker": "LibraryAPI\\Services\\IAuthorService.cs",
+              "ToolTip": "D:\\Programs\\Labs\\LibraryAPI\\LibraryAPI\\Services\\IAuthorService.cs",
+              "RelativeToolTip": "LibraryAPI\\Services\\IAuthorService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T13:11:12.838Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AuthorRepository.cs",
+              "DocumentMoniker": "D:\\Programs\\Labs\\LibraryAPI\\LibraryAPI\\Repositories\\AuthorRepository.cs",
+              "RelativeDocumentMoniker": "LibraryAPI\\Repositories\\AuthorRepository.cs",
+              "ToolTip": "D:\\Programs\\Labs\\LibraryAPI\\LibraryAPI\\Repositories\\AuthorRepository.cs",
+              "RelativeToolTip": "LibraryAPI\\Repositories\\AuthorRepository.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAswDMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T13:11:42.675Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Author.cs",
+              "DocumentMoniker": "D:\\Programs\\Labs\\LibraryAPI\\LibraryAPI\\Entities\\Author.cs",
+              "RelativeDocumentMoniker": "LibraryAPI\\Entities\\Author.cs",
+              "ToolTip": "D:\\Programs\\Labs\\LibraryAPI\\LibraryAPI\\Entities\\Author.cs",
+              "RelativeToolTip": "LibraryAPI\\Entities\\Author.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T13:11:56.864Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "BookDto.cs",
+              "DocumentMoniker": "D:\\Programs\\Labs\\LibraryAPI\\LibraryAPI\\DTO\\BookDto.cs",
+              "RelativeDocumentMoniker": "LibraryAPI\\DTO\\BookDto.cs",
+              "ToolTip": "D:\\Programs\\Labs\\LibraryAPI\\LibraryAPI\\DTO\\BookDto.cs",
+              "RelativeToolTip": "LibraryAPI\\DTO\\BookDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T13:03:15.576Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AuthorDto.cs",
+              "DocumentMoniker": "D:\\Programs\\Labs\\LibraryAPI\\LibraryAPI\\DTO\\AuthorDto.cs",
+              "RelativeDocumentMoniker": "LibraryAPI\\DTO\\AuthorDto.cs",
+              "ToolTip": "D:\\Programs\\Labs\\LibraryAPI\\LibraryAPI\\DTO\\AuthorDto.cs",
+              "RelativeToolTip": "LibraryAPI\\DTO\\AuthorDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T14:31:15.979Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DateOnlyJsonConverter.cs",
+              "DocumentMoniker": "D:\\Programs\\Labs\\LibraryAPI\\LibraryAPI\\DateOnlyJsonConverter.cs",
+              "RelativeDocumentMoniker": "LibraryAPI\\DateOnlyJsonConverter.cs",
+              "ToolTip": "D:\\Programs\\Labs\\LibraryAPI\\LibraryAPI\\DateOnlyJsonConverter.cs",
+              "RelativeToolTip": "LibraryAPI\\DateOnlyJsonConverter.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAuwBMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T13:30:16.654Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Programs\\Labs\\LibraryAPI\\LibraryAPI\\Program.cs",
+              "RelativeDocumentMoniker": "LibraryAPI\\Program.cs",
+              "ToolTip": "D:\\Programs\\Labs\\LibraryAPI\\LibraryAPI\\Program.cs",
+              "RelativeToolTip": "LibraryAPI\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T12:59:11.068Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IBookRepository.cs",
+              "DocumentMoniker": "D:\\Programs\\Labs\\LibraryAPI\\LibraryAPI\\Repositories\\IBookRepository.cs",
+              "RelativeDocumentMoniker": "LibraryAPI\\Repositories\\IBookRepository.cs",
+              "ToolTip": "D:\\Programs\\Labs\\LibraryAPI\\LibraryAPI\\Repositories\\IBookRepository.cs",
+              "RelativeToolTip": "LibraryAPI\\Repositories\\IBookRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T13:41:37.465Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Book.cs",
+              "DocumentMoniker": "D:\\Programs\\Labs\\LibraryAPI\\LibraryAPI\\Entities\\Book.cs",
+              "RelativeDocumentMoniker": "LibraryAPI\\Entities\\Book.cs",
+              "ToolTip": "D:\\Programs\\Labs\\LibraryAPI\\LibraryAPI\\Entities\\Book.cs",
+              "RelativeToolTip": "LibraryAPI\\Entities\\Book.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T13:27:38.146Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "BooksController.cs",
+              "DocumentMoniker": "D:\\Programs\\Labs\\LibraryAPI\\LibraryAPI\\Controllers\\BooksController.cs",
+              "RelativeDocumentMoniker": "LibraryAPI\\Controllers\\BooksController.cs",
+              "ToolTip": "D:\\Programs\\Labs\\LibraryAPI\\LibraryAPI\\Controllers\\BooksController.cs",
+              "RelativeToolTip": "LibraryAPI\\Controllers\\BooksController.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAwwEUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T13:05:21.277Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "BookService.cs",
+              "DocumentMoniker": "D:\\Programs\\Labs\\LibraryAPI\\LibraryAPI\\Services\\BookService.cs",
+              "RelativeDocumentMoniker": "LibraryAPI\\Services\\BookService.cs",
+              "ToolTip": "D:\\Programs\\Labs\\LibraryAPI\\LibraryAPI\\Services\\BookService.cs",
+              "RelativeToolTip": "LibraryAPI\\Services\\BookService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T13:04:54.227Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IBookService.cs",
+              "DocumentMoniker": "D:\\Programs\\Labs\\LibraryAPI\\LibraryAPI\\Services\\IBookService.cs",
+              "RelativeDocumentMoniker": "LibraryAPI\\Services\\IBookService.cs",
+              "ToolTip": "D:\\Programs\\Labs\\LibraryAPI\\LibraryAPI\\Services\\IBookService.cs",
+              "RelativeToolTip": "LibraryAPI\\Services\\IBookService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T13:04:15.74Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
